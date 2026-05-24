@@ -88,9 +88,22 @@ def qa_via_summary(qa, summ, question: str, article: str, max_summary_length: in
 
 def evaluate_strategies(qa, summ, test_set: pd.DataFrame, articles_df: pd.DataFrame) -> dict:
     """
-    Run both strategies on every row of the test set; compute per-strategy EM/F1.
+    Run both strategies on every row of the test set and compute metrics.
+
+    Returns a dictionary containing:
+    - strategy_a: sub-dict with EM, F1, and n
+    - strategy_b: sub-dict with EM, F1, and n
+    - predictions: list of prediction records for both strategies
     """
     predictions = []
+
+    # Avoid modifying original DataFrames
+    test_set = test_set.copy()
+    articles_df = articles_df.copy()
+
+    # Normalize article_id type to avoid int/string lookup issues
+    test_set["article_id"] = test_set["article_id"].astype(str)
+    articles_df["article_id"] = articles_df["article_id"].astype(str)
 
     articles_by_id = articles_df.set_index("article_id")["text"].to_dict()
 
@@ -117,29 +130,27 @@ def evaluate_strategies(qa, summ, test_set: pd.DataFrame, articles_df: pd.DataFr
             "strategy_a_pred": strategy_a_pred,
             "strategy_b_pred": strategy_b_pred,
             "gold_answer": gold_answer,
-            "strategy_a_em": strategy_a_em,
-            "strategy_a_f1": strategy_a_f1,
-            "strategy_b_em": strategy_b_em,
-            "strategy_b_f1": strategy_b_f1,
+            "strategy_a_em": int(strategy_a_em),
+            "strategy_a_f1": float(strategy_a_f1),
+            "strategy_b_em": int(strategy_b_em),
+            "strategy_b_f1": float(strategy_b_f1),
         })
 
     pred_df = pd.DataFrame(predictions)
 
     return {
         "strategy_a": {
-            "em": pred_df["strategy_a_em"].mean(),
-            "f1": pred_df["strategy_a_f1"].mean(),
-            "n": len(pred_df),
+            "em": float(pred_df["strategy_a_em"].mean()),
+            "f1": float(pred_df["strategy_a_f1"].mean()),
+            "n": int(len(pred_df)),
         },
         "strategy_b": {
-            "em": pred_df["strategy_b_em"].mean(),
-            "f1": pred_df["strategy_b_f1"].mean(),
-            "n": len(pred_df),
+            "em": float(pred_df["strategy_b_em"].mean()),
+            "f1": float(pred_df["strategy_b_f1"].mean()),
+            "n": int(len(pred_df)),
         },
         "predictions": predictions,
     }
-
-    
 
 
 def main() -> None:
