@@ -1,4 +1,21 @@
 qid,article_id,question,gold_answer,gold_evidence_in_article
-EX_01,REPLACE_WITH_ARTICLE_ID_FROM_tech_news_articles_csv,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD_AS_LITERAL_SUBSTRING_OF_ARTICLE,REPLACE_WITH_~1_SENTENCE_FROM_ARTICLE_CONTAINING_THE_ANSWER
-EX_02,REPLACE_WITH_ARTICLE_ID,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD,REPLACE_WITH_EVIDENCE_SENTENCE
-EX_03,REPLACE_WITH_ARTICLE_ID,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD,REPLACE_WITH_EVIDENCE_SENTENCE
+EX_01,NEWS_0001,Which country arrested Roman Polanski?,Switzerland,"Polanski, 76, was taken into custody trying to enter Switzerland on Saturday, Zurich police said."
+EX_02,NEWS_0001,What movie earned Polanski an Academy Award for Best Director?,The Pianist,"He declined to appear in person to collect his Academy Award for Best Director for ""The Pianist"" in 2003."
+EX_03,NEWS_0001,How old was the girl mentioned in the case against Polanski?,13-year-old,"The director pleaded guilty in 1977 to a single count of having unlawful sexual intercourse with a minor, acknowledging he had sex with a 13-year-old girl."
+EX_04,NEWS_0004,Who was named the world's richest person by Forbes?,Warren Buffett,"Forbes' list of the world's wealthy has named Warren Buffett the richest person on the planet."
+EX_05,NEWS_0004,Which company did Bill Gates co-found?,Microsoft,"Gates, the co-founder of Microsoft, is now ranked as the world's third richest person."
+EX_06,NEWS_0014,What medical emergency did Martin Sheen suffer during the filming of Apocalypse Now?,heart attack,"Martin Sheen got the heart attack, and they didn't know what they would do if they lost Martin."
+EX_07,NEWS_0007,Which organization warned about cybercriminals targeting social networks?,FBI,"That's because more cyberthieves are targeting increasingly popular social networking sites that provide a gold mine of personal information, according to the FBI."
+EX_08,NEWS_0007,What kind of attack tricks users into revealing passwords?,phishing attack,"The process, known as a phishing attack or malware, can infiltrate users' accounts without their consent."
+EX_09,NEWS_0007,Why are cybercriminals targeting social networking sites?,provide a gold mine of personal information,"That's because more cyberthieves are targeting increasingly popular social networking sites that provide a gold mine of personal information, according to the FBI."
+EX_10,NEWS_0009,In which Mexican city did the casino attack occur?,Monterrey,"At least 40 people were killed and numerous others injured in a reported grenade attack at a casino in Monterrey, Mexico."
+EX_11,NEWS_0009,How many people were reported killed in the casino attack?,At least 40 people,"At least 40 people were killed and numerous others injured in a reported grenade attack at a casino in Monterrey, Mexico."
+EX_12,NEWS_0009,Which cartel was mentioned as fighting for trafficking routes?,Gulf Cartel,"The Gulf Cartel and Los Zetas are vying for control of trafficking routes into the United States."
+EX_13,NEWS_0011,Who sang during the Obamas' first dance?,Beyoncé,"The Obamas were serenaded by Beyoncé during their first dance at the Neighborhood Ball Tuesday night."
+EX_14,NEWS_0011,Who designed Michelle Obama's inaugural gown?,Jason Wu,"The first lady was clad in a long white gown designed by up-and-coming designer Jason Wu, 26."
+EX_15,NEWS_0022,Which luxury brand hired Baz Luhrmann to create a film advertisement?,Chanel,"Following the film's box-office success Luhrmann landed a highly lucrative Chanel contract, making a Red Curtain-inspired 2004 film for Chanel No. 5, starring Nicole Kidman."
+EX_16,NEWS_0013,Which browser did the article recommend instead of Internet Explorer?,Firefox,"You're better off with a newer build of Firefox or possibly Google Chrome or Safari."
+EX_17,NEWS_0013,What online service was recommended for managing documents and spreadsheets?,Google Docs,"I have to point out that it's even possible to manage basic documents and spreadsheets online for free with Google Docs."
+EX_18,NEWS_0017,What was the name of Pavarotti's best-selling classical album?,The Three Tenors in Concert,"1994's ""The Three Tenors in Concert,"" with Placido Domingo and Jose Carreras, remains the best selling classical album of all time."
+EX_19,NEWS_0019,Which Beatle asked George Harrison to join the band?,Paul McCartney,"Harrison was just 15 when schoolmate Paul McCartney asked him to join his and John Lennon's band, the Quarrymen."
+EX_20,NEWS_0024,Which movie was criticized for showing smoking scenes?,X-Men Origins: Wolverine,"American Medical Association Alliance President Sandi Frost used as her chief example of a movie with ""gratuitous smoking"" this month's blockbuster ""X-Men Origins: Wolverine."""

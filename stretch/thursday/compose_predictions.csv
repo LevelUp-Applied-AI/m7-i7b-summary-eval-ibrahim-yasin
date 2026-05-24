@@ -1,0 +1,21 @@
+qid,question,strategy_a_pred,strategy_b_pred,gold_answer,strategy_a_em,strategy_a_f1,strategy_b_em,strategy_b_f1
+EX_01,Which country arrested Roman Polanski?,Los Angeles,Switzerland,Switzerland,0,0.0,1,1.0
+EX_02,What movie earned Polanski an Academy Award for Best Director?,The Pianist,NEW,The Pianist,1,1.0,0,0.0
+EX_03,How old was the girl mentioned in the case against Polanski?,13,76,13-year-old,0,0.0,0,0.0
+EX_04,Who was named the world's richest person by Forbes?,Warren Buffett,Bill Gates,Warren Buffett,1,1.0,0,0.0
+EX_05,Which company did Bill Gates co-found?,Microsoft,Microsoft,Microsoft,1,1.0,1,1.0
+EX_06,What medical emergency did Martin Sheen suffer during the filming of Apocalypse Now?,heart attack,TheGodfather,heart attack,1,1.0,0,0.0
+EX_07,Which organization warned about cybercriminals targeting social networks?,American Civil Liberties Union,Experts,FBI,0,0.0,0,0.0
+EX_08,What kind of attack tricks users into revealing passwords?,phishing,cybercrooks,phishing attack,0,0.6666666666666666,0,0.0
+EX_09,Why are cybercriminals targeting social networking sites?,very adept to using social engineering,Social networking sites show there is ample opportunity to find more victims,provide a gold mine of personal information,0,0.0,0,0.0
+EX_10,In which Mexican city did the casino attack occur?,Monterrey,Monterrey,Monterrey,1,1.0,1,1.0
+EX_11,How many people were reported killed in the casino attack?,20,At least 40,At least 40 people,0,0.0,0,0.8571428571428571
+EX_12,Which cartel was mentioned as fighting for trafficking routes?,The Gulf Cartel and Los Zetas,Nuevo Leon,Gulf Cartel,0,0.5714285714285715,0,0.0
+EX_13,Who sang during the Obamas' first dance?,his wife,Etta James,Beyoncé,0,0.0,0,0.0
+EX_14,Who designed Michelle Obama's inaugural gown?,Jason Wu,Jason Wu,Jason Wu,1,1.0,1,1.0
+EX_15,Which luxury brand hired Baz Luhrmann to create a film advertisement?,Chanel,Strictly Ballroom,Chanel,1,1.0,0,0.0
+EX_16,Which browser did the article recommend instead of Internet Explorer?,human-created,Chris Pirillo,Firefox,0,0.0,0,0.0
+EX_17,What online service was recommended for managing documents and spreadsheets?,Google Docs,If you use more than one computer on a regular basis,Google Docs,1,1.0,0,0.0
+EX_18,What was the name of Pavarotti's best-selling classical album?,The Three Tenors in Concert,Luciano Pavarotti,The Three Tenors in Concert,1,1.0,0,0.0
+EX_19,Which Beatle asked George Harrison to join the band?,Quarrymen,58,Paul McCartney,0,0.0,0,0.0
+EX_20,Which movie was criticized for showing smoking scenes?,Wolverine,American Medical Association Alliance,X-Men Origins: Wolverine,0,0.5,0,0.0
